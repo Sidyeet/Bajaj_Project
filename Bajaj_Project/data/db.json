@@ -1,0 +1,717 @@
+{
+  "test_offline_job": {
+    "status": "COMPLETED",
+    "data": {
+      "pagewise_line_items": [
+        {
+          "page_no": "1",
+          "bill_items": []
+        }
+      ],
+      "total_item_count": 0,
+      "reconciled_amount": 0,
+      "tax_amount": 0.0,
+      "extracted_bill_total": 0.0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  },
+  "c51b969f-862a-4385-8bf4-10b5bf2dfb65": {
+    "job_id": "c51b969f-862a-4385-8bf4-10b5bf2dfb65",
+    "status": "COMPLETED",
+    "filename": "Screenshot 2025-11-27 140418.png",
+    "data": {
+      "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_key*here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+      "reconciled_amount": 0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  },
+  "5d6e8a65-7da1-47b7-a11d-ff47ba863018": {
+    "job_id": "5d6e8a65-7da1-47b7-a11d-ff47ba863018",
+    "status": "COMPLETED",
+    "filename": "Screenshot 2025-11-27 140418.png",
+    "data": {
+      "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_key*here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+      "reconciled_amount": 0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  },
+  "5fbf6487-ae4d-4188-9fe8-06aa147f60de": {
+    "job_id": "5fbf6487-ae4d-4188-9fe8-06aa147f60de",
+    "status": "COMPLETED",
+    "filename": "Screenshot 2025-11-27 140418.png",
+    "data": {
+      "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_key*here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+      "reconciled_amount": 0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  },
+  "0c7e9088-326b-42ee-962b-e4447af73a00": {
+    "job_id": "0c7e9088-326b-42ee-962b-e4447af73a00",
+    "status": "COMPLETED",
+    "filename": "Screenshot 2025-11-27 140418.png",
+    "data": {
+      "error": "404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+      "reconciled_amount": 0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  },
+  "edca9abc-ff31-4d92-92a4-baaad276bb50": {
+    "job_id": "edca9abc-ff31-4d92-92a4-baaad276bb50",
+    "status": "COMPLETED",
+    "filename": "Screenshot 2025-11-27 140418.png",
+    "data": {
+      "pagewise_line_items": [
+        {
+          "page_no": "1",
+          "bill_items": [
+            {
+              "item_name": "ROOM/BED CHARGES Ward Room Bed No. GENERAL WARDIGW-04",
+              "item_amount": 3000.0,
+              "item_rate": 1500.0,
+              "item_quantity": 2.0
+            },
+            {
+              "item_name": "LFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HBSAG",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "CBC",
+              "item_amount": 450.0,
+              "item_rate": 450.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HIV",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "KFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HCV",
+              "item_amount": 1800.0,
+              "item_rate": 1800.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PTINR",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "ANESTHESIA",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "SUPER SPECIALIST DR. VISIT",
+              "item_amount": 2400.0,
+              "item_rate": 800.0,
+              "item_quantity": 3.0
+            },
+            {
+              "item_name": "RIRS SURGERY CHARGE",
+              "item_amount": 40000.0,
+              "item_rate": 40000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "OT CHARGE",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PHARMACY",
+              "item_amount": 25705.0,
+              "item_rate": 25706.0,
+              "item_quantity": 1.0
+            }
+          ]
+        }
+      ],
+      "total_item_count": 13,
+      "reconciled_amount": 116755.0,
+      "tax_amount": 0.0,
+      "extracted_bill_total": 116755.0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  },
+  "3f368046-d984-4124-a596-776e4ec5d4a6": {
+    "job_id": "3f368046-d984-4124-a596-776e4ec5d4a6",
+    "status": "COMPLETED",
+    "filename": "Screenshot 2025-11-27 140418.png",
+    "data": {
+      "pagewise_line_items": [
+        {
+          "page_no": "1",
+          "bill_items": [
+            {
+              "item_name": "ROOM/BED CHARGES Ward Room Bed No. GENERAL WARDIGW-04",
+              "item_amount": 3000.0,
+              "item_rate": 1500.0,
+              "item_quantity": 2.0
+            },
+            {
+              "item_name": "LFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HBSAG",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "CBC",
+              "item_amount": 450.0,
+              "item_rate": 450.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HIV",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "KFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HCV",
+              "item_amount": 1800.0,
+              "item_rate": 1800.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PTINR",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "ANESTHESIA",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "SUPER SPECIALIST DR. VISIT",
+              "item_amount": 2400.0,
+              "item_rate": 800.0,
+              "item_quantity": 3.0
+            },
+            {
+              "item_name": "RIRS SURGERY CHARGE",
+              "item_amount": 40000.0,
+              "item_rate": 40000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "OT CHARGE",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PHARMACY",
+              "item_amount": 25705.0,
+              "item_rate": 25706.0,
+              "item_quantity": 1.0
+            }
+          ]
+        }
+      ],
+      "total_item_count": 13,
+      "reconciled_amount": 116755.0,
+      "tax_amount": 0.0,
+      "extracted_bill_total": 116755.0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  },
+  "cc1d7f17-f7cb-4bd6-843d-e49e1c110159": {
+    "job_id": "cc1d7f17-f7cb-4bd6-843d-e49e1c110159",
+    "status": "COMPLETED",
+    "filename": "Screenshot 2025-11-27 140418.png",
+    "data": {
+      "pagewise_line_items": [
+        {
+          "page_no": "1",
+          "bill_items": [
+            {
+              "item_name": "ROOM/BED CHARGES Ward Room Bed",
+              "item_amount": 3000.0,
+              "item_rate": 1500.0,
+              "item_quantity": 2.0
+            },
+            {
+              "item_name": "LFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HBSAG",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "CBC",
+              "item_amount": 450.0,
+              "item_rate": 450.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HIV",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "KFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HCV",
+              "item_amount": 1800.0,
+              "item_rate": 1800.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PTINR",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "ANESTHESIA",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "SUPER SPECIALIST DR. VISIT",
+              "item_amount": 2400.0,
+              "item_rate": 800.0,
+              "item_quantity": 3.0
+            },
+            {
+              "item_name": "RIRS SURGERY CHARGE",
+              "item_amount": 40000.0,
+              "item_rate": 40000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "OT CHARGE",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PHARMACY",
+              "item_amount": 25705.0,
+              "item_rate": 25706.0,
+              "item_quantity": 1.0
+            }
+          ]
+        }
+      ],
+      "total_item_count": 13,
+      "reconciled_amount": 116755.0,
+      "tax_amount": 0.0,
+      "extracted_bill_total": 116755.0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  },
+  "1e9eccd2-fcd8-4f16-95f0-0724388175dd": {
+    "job_id": "1e9eccd2-fcd8-4f16-95f0-0724388175dd",
+    "status": "COMPLETED",
+    "filename": "Screenshot 2025-11-27 140418.png",
+    "data": {
+      "pagewise_line_items": [
+        {
+          "page_no": "1",
+          "bill_items": [
+            {
+              "item_name": "ROOM/BED CHARGES Ward Room Bed No. GENERAL WARDIGW-04",
+              "item_amount": 3000.0,
+              "item_rate": 1500.0,
+              "item_quantity": 2.0
+            },
+            {
+              "item_name": "LFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HBSAG",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "CBC",
+              "item_amount": 450.0,
+              "item_rate": 450.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HIV",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "KFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HCV",
+              "item_amount": 1800.0,
+              "item_rate": 1800.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PTINR",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "ANESTHESIA",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "SUPER SPECIALIST DR. VISIT",
+              "item_amount": 2400.0,
+              "item_rate": 800.0,
+              "item_quantity": 3.0
+            },
+            {
+              "item_name": "RIRS SURGERY CHARGE",
+              "item_amount": 40000.0,
+              "item_rate": 40000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "OT CHARGE",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PHARMACY",
+              "item_amount": 25705.0,
+              "item_rate": 25706.0,
+              "item_quantity": 1.0
+            }
+          ]
+        }
+      ],
+      "total_item_count": 13,
+      "reconciled_amount": 116755.0,
+      "tax_amount": 0.0,
+      "extracted_bill_total": 116755.0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  },
+  "0a92518f-746e-4c08-ad9f-d8da0ef22d98": {
+    "job_id": "0a92518f-746e-4c08-ad9f-d8da0ef22d98",
+    "status": "COMPLETED",
+    "filename": "Screenshot 2025-11-27 140418.png",
+    "data": {
+      "pagewise_line_items": [
+        {
+          "page_no": "1",
+          "bill_items": [
+            {
+              "item_name": "ROOM/BED CHARGES Ward Room/Bed No. GENERAL WARDIGW-04",
+              "item_amount": 3000.0,
+              "item_rate": 1500.0,
+              "item_quantity": 2.0
+            },
+            {
+              "item_name": "LFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HBSAG",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "CBC",
+              "item_amount": 450.0,
+              "item_rate": 450.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HIV",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "KFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HCV",
+              "item_amount": 1800.0,
+              "item_rate": 1800.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PTINR",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "ANESTHESIA",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "SUPER SPECIALIST DR. VISIT",
+              "item_amount": 2400.0,
+              "item_rate": 800.0,
+              "item_quantity": 3.0
+            },
+            {
+              "item_name": "RIRS SURGERY CHARGE",
+              "item_amount": 40000.0,
+              "item_rate": 40000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "OT CHARGE",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PHARMACY",
+              "item_amount": 25705.0,
+              "item_rate": 25706.0,
+              "item_quantity": 1.0
+            }
+          ]
+        }
+      ],
+      "total_item_count": 13,
+      "reconciled_amount": 116755.0,
+      "tax_amount": 0.0,
+      "extracted_bill_total": 116755.0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  },
+  "ece4ab66-9580-4680-894f-8fa7df204248": {
+    "job_id": "ece4ab66-9580-4680-894f-8fa7df204248",
+    "status": "COMPLETED",
+    "filename": "Screenshot 2025-11-27 140418.png",
+    "data": {
+      "pagewise_line_items": [
+        {
+          "page_no": "1",
+          "bill_items": [
+            {
+              "item_name": "ROOM/BED CHARGES Ward Room Bed",
+              "item_amount": 3000.0,
+              "item_rate": 1500.0,
+              "item_quantity": 2.0
+            },
+            {
+              "item_name": "LFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HBSAG",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "CBC",
+              "item_amount": 450.0,
+              "item_rate": 450.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HIV",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "KFT",
+              "item_amount": 950.0,
+              "item_rate": 950.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "HCV",
+              "item_amount": 1800.0,
+              "item_rate": 1800.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PTINR",
+              "item_amount": 500.0,
+              "item_rate": 500.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "ANESTHESIA",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "SUPER SPECIALIST DR. VISIT",
+              "item_amount": 2400.0,
+              "item_rate": 800.0,
+              "item_quantity": 3.0
+            },
+            {
+              "item_name": "RIRS SURGERY CHARGE",
+              "item_amount": 40000.0,
+              "item_rate": 40000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "OT CHARGE",
+              "item_amount": 20000.0,
+              "item_rate": 20000.0,
+              "item_quantity": 1.0
+            },
+            {
+              "item_name": "PHARMACY",
+              "item_amount": 25705.0,
+              "item_rate": 25706.0,
+              "item_quantity": 1.0
+            }
+          ]
+        }
+      ],
+      "total_item_count": 13,
+      "reconciled_amount": 116755.0,
+      "tax_amount": 0.0,
+      "extracted_bill_total": 116755.0,
+      "validation_status": "VERIFIED",
+      "validation_notes": []
+    },
+    "fraud_report": {
+      "is_fraud_suspected": true,
+      "warnings": [
+        "Font size anomaly detected in numeric fields."
+      ]
+    }
+  }
+}

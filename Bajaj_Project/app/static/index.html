@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siddhant_Maingi (Bajaj Finserv Health Limited – DATATHON)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #F0F9FF;
+            --card-bg: #FFFFFF;
+            --accent: #005DAC;
+            --text-primary: #0F0F0F;
+            --text-secondary: #475569;
+            --success: #10b981;
+            --error: #ef4444;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 0;
+            text-align: center;
+            background: linear-gradient(to bottom, #FFFFFF, var(--bg-color));
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        h1 {
+            font-weight: 600;
+            margin: 0;
+            color: var(--accent);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin-top: 3rem;
+        }
+
+        .upload-zone {
+            background-color: var(--card-bg);
+            border: 2px dashed #cbd5e1;
+            border-radius: 1rem;
+            padding: 4rem 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        .upload-zone:hover {
+            border-color: var(--accent);
+            background-color: #f8fafc;
+        }
+
+        .upload-zone p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+
+        .btn {
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 1rem;
+            transition: transform 0.1s;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        #fileInput {
+            display: none;
+        }
+
+        #status-area {
+            margin-top: 2rem;
+            display: none;
+        }
+
+        .status-card {
+            background-color: var(--card-bg);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        .status-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .badge {
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .badge.processing {
+            background-color: #fef3c7;
+            color: #d97706;
+        }
+
+        .badge.completed {
+            background-color: #d1fae5;
+            color: #059669;
+        }
+
+        .badge.failed {
+            background-color: #fee2e2;
+            color: #dc2626;
+        }
+
+        .badge.safe {
+            background-color: #d1fae5;
+            color: #059669;
+        }
+
+        .badge.suspicious {
+            background-color: #fee2e2;
+            color: #dc2626;
+        }
+
+        pre {
+            background-color: #f1f5f9;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            overflow-x: auto;
+            color: #334155;
+            font-size: 0.9rem;
+            max-height: 400px;
+            overflow-y: auto;
+            border: 1px solid #e2e8f0;
+        }
+
+        .loader {
+            width: 24px;
+            height: 24px;
+            border: 3px solid var(--text-secondary);
+            border-bottom-color: transparent;
+            border-radius: 50%;
+            display: inline-block;
+            box-sizing: border-box;
+            animation: rotation 1s linear infinite;
+        }
+
+        @keyframes rotation {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                < !DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Siddhant_Maingi (Bajaj Finserv Health Limited – DATATHON)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet"><style> :root {
+                    --bg-color: #F0F9FF;
+                    --card-bg: #FFFFFF;
+                    --accent: #005DAC;
+                    --text-primary: #0F0F0F;
+                    --text-secondary: #475569;
+                    --success: #10b981;
+                    --error: #ef4444;
+                }
+
+                body {
+                    font-family: 'Outfit', sans-serif;
+                    background-color: var(--bg-color);
+                    color: var(--text-primary);
+                    margin: 0;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    min-height: 100vh;
+                }
+
+                header {
+                    width: 100%;
+                    padding: 2rem 0;
+                    text-align: center;
+                    background: linear-gradient(to bottom, #FFFFFF, var(--bg-color));
+                    border-bottom: 1px solid #e2e8f0;
+                }
+
+                h1 {
+                    font-weight: 600;
+                    margin: 0;
+                    color: var(--accent);
+                }
+
+                .container {
+                    width: 90%;
+                    max-width: 800px;
+                    margin-top: 3rem;
+                }
+
+                .upload-zone {
+                    background-color: var(--card-bg);
+                    border: 2px dashed #cbd5e1;
+                    border-radius: 1rem;
+                    padding: 4rem 2rem;
+                    text-align: center;
+                    transition: all 0.3s ease;
+                    cursor: pointer;
+                    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+                }
+
+                .upload-zone:hover {
+                    border-color: var(--accent);
+                    background-color: #f8fafc;
+                }
+
+                .upload-zone p {
+                    color: var(--text-secondary);
+                    font-size: 1.1rem;
+                }
+
+                .btn {
+                    background-color: var(--accent);
+                    color: white;
+                    border: none;
+                    padding: 0.75rem 2rem;
+                    border-radius: 0.5rem;
+                    font-size: 1rem;
+                    font-weight: 600;
+                    cursor: pointer;
+                    margin-top: 1rem;
+                    transition: transform 0.1s;
+                }
+
+                .btn:active {
+                    transform: scale(0.98);
+                }
+
+                #fileInput {
+                    display: none;
+                }
+
+                #status-area {
+                    margin-top: 2rem;
+                    display: none;
+                }
+
+                .status-card {
+                    background-color: var(--card-bg);
+                    border-radius: 1rem;
+                    padding: 1.5rem;
+                    border: 1px solid #e2e8f0;
+                    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+                }
+
+                .status-header {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    margin-bottom: 1rem;
+                }
+
+                .badge {
+                    padding: 0.25rem 0.75rem;
+                    border-radius: 1rem;
+                    font-size: 0.8rem;
+                    font-weight: 600;
+                }
+
+                .badge.processing {
+                    background-color: #fef3c7;
+                    color: #d97706;
+                }
+
+                .badge.completed {
+                    background-color: #d1fae5;
+                    color: #059669;
+                }
+
+                .badge.failed {
+                    background-color: #fee2e2;
+                    color: #dc2626;
+                }
+
+                .badge.safe {
+                    background-color: #d1fae5;
+                    color: #059669;
+                }
+
+                .badge.suspicious {
+                    background-color: #fee2e2;
+                    color: #dc2626;
+                }
+
+                pre {
+                    background-color: #f1f5f9;
+                    padding: 1rem;
+                    border-radius: 0.5rem;
+                    overflow-x: auto;
+                    color: #334155;
+                    font-size: 0.9rem;
+                    max-height: 400px;
+                    overflow-y: auto;
+                    border: 1px solid #e2e8f0;
+                }
+
+                .loader {
+                    width: 24px;
+                    height: 24px;
+                    border: 3px solid var(--text-secondary);
+                    border-bottom-color: transparent;
+                    border-radius: 50%;
+                    display: inline-block;
+                    box-sizing: border-box;
+                    animation: rotation 1s linear infinite;
+                }
+
+                @keyframes rotation {
+                    0% {
+                        transform: rotate(0deg);
+                    }
+
+                    100% {
+                        transform: rotate(360deg);
+                    }
+                }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Pay Right AI System</h1>
+    </header>
+
+    <div class="container">
+        <div class="upload-zone" id="drop-zone">
+            <p>Drag & Drop your medical bill here</p>
+            <p>or</p>
+            <button class="btn" id="upload-btn">Choose File</button>
+            <input type="file" id="fileInput" accept="image/*,application/pdf">
+        </div>
+
+        <div class="url-input-zone" style="margin-top: 2rem; text-align: center;">
+            <p style="margin-bottom: 0.5rem; color: var(--text-secondary);">Or process via URL</p>
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <input type="text" id="urlInput" placeholder="Enter Bill URL"
+                    style="padding: 0.75rem; border-radius: 0.5rem; border: 1px solid #cbd5e1; width: 60%; font-family: inherit;">
+                <button class="btn" id="urlBtn" style="margin-top: 0;">Process URL</button>
+            </div>
+        </div>
+
+        <div id="status-area">
+            <div class="status-card">
+                <div class="status-header">
+                    <span>Status: <span id="status-badge" class="badge">PENDING</span></span>
+                    <div id="loader" class="loader" style="display: none;"></div>
+                </div>
+
+                <div id="result-content" style="display: none;">
+                    <h3>Extraction Results</h3>
+                    <pre id="json-output"></pre>
+
+                    <div id="fraud-card"
+                        style="display: none; margin-top: 1rem; border-top: 1px solid #e2e8f0; padding-top: 1rem;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <h4 style="margin: 0;">Fraud Detection Report</h4>
+                            <span id="fraud-badge" class="badge"></span>
+                        </div>
+                        <div id="fraud-content"></div>
+                    </div>
+
+                    <button class="btn" id="export-btn" style="margin-top: 1rem;">Export to CSV</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const dropZone = document.getElementById('drop-zone');
+        const fileInput = document.getElementById('fileInput');
+        const uploadBtn = document.getElementById('upload-btn');
+        const statusArea = document.getElementById('status-area');
+        const statusBadge = document.getElementById('status-badge');
+        const loader = document.getElementById('loader');
+        const resultContent = document.getElementById('result-content');
+        const jsonOutput = document.getElementById('json-output');
+        const fraudCard = document.getElementById('fraud-card');
+        const fraudBadge = document.getElementById('fraud-badge');
+        const fraudContent = document.getElementById('fraud-content');
+        const exportBtn = document.getElementById('export-btn');
+        const urlInput = document.getElementById('urlInput');
+        const urlBtn = document.getElementById('urlBtn');
+
+        urlBtn.addEventListener('click', handleUrlSubmit);
+
+        async function handleUrlSubmit() {
+            const url = urlInput.value.trim();
+            if (!url) return alert("Please enter a URL");
+
+            // Reset UI
+            statusArea.style.display = 'block';
+            resultContent.style.display = 'none';
+            fraudCard.style.display = 'none';
+            statusBadge.className = 'badge processing';
+            statusBadge.innerText = 'PROCESSING';
+            loader.style.display = 'inline-block';
+
+            try {
+                const res = await fetch('/extract-bill-data', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ document: url })
+                });
+
+                const data = await res.json();
+
+                if (data.is_success) {
+                    showResult(data);
+                } else {
+                    showError(data.error || "Unknown error");
+                }
+
+            } catch (err) {
+                showError(err.message);
+            }
+        }
+
+        let currentData = null;
+
+        uploadBtn.addEventListener('click', () => fileInput.click());
+
+        fileInput.addEventListener('change', handleFileSelect);
+
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.style.borderColor = 'var(--accent)';
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.style.borderColor = '#cbd5e1';
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.style.borderColor = '#cbd5e1';
+            if (e.dataTransfer.files.length) {
+                fileInput.files = e.dataTransfer.files;
+                handleFileSelect();
+            }
+        });
+
+        async function handleFileSelect() {
+            const file = fileInput.files[0];
+            if (!file) return;
+
+            // Reset UI
+            statusArea.style.display = 'block';
+            resultContent.style.display = 'none';
+            fraudCard.style.display = 'none';
+            statusBadge.className = 'badge processing';
+            statusBadge.innerText = 'PROCESSING';
+            loader.style.display = 'inline-block';
+
+            await uploadFile(file);
+        }
+
+        async function uploadFile(file) {
+            try {
+                const formData = new FormData();
+                formData.append('file', file);
+
+                const uploadRes = await fetch('/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (!uploadRes.ok) throw new Error("Upload failed");
+
+                const uploadData = await uploadRes.json();
+                const jobId = uploadData.job_id;
+
+                // 2. Poll Status
+                pollStatus(jobId);
+
+            } catch (err) {
+                showError(err.message);
+            }
+        }
+
+        async function pollStatus(jobId) {
+            const interval = setInterval(async () => {
+                try {
+                    const res = await fetch(`/status/${jobId}`);
+                    const data = await res.json();
+
+                    if (data.status === 'COMPLETED') {
+                        clearInterval(interval);
+                        showResult(data);
+                    } else if (data.status === 'FAILED') {
+                        clearInterval(interval);
+                        showError(data.error || 'Unknown error occurred');
+                    }
+                } catch (err) {
+                    clearInterval(interval);
+                    showError(err.message);
+                }
+            }, 2000);
+        }
+
+        function showResult(data) {
+            currentData = data;
+            loader.style.display = 'none';
+            resultContent.style.display = 'block';
+            statusBadge.className = 'badge completed';
+            statusBadge.innerText = 'COMPLETED';
+            jsonOutput.innerText = JSON.stringify(data, null, 2);
+
+            // Show Fraud Report
+            if (data.fraud_report) {
+                fraudCard.style.display = 'block';
+                const isFraud = data.fraud_report.is_fraud_suspected;
+
+                if (isFraud) {
+                    fraudBadge.className = 'badge suspicious';
+                    fraudBadge.innerText = 'SUSPICIOUS';
+
+                    let warningsHtml = '<ul style="color: #ef4444; margin: 0; padding-left: 1.5rem;">';
+                    data.fraud_report.warnings.forEach(w => {
+                        warningsHtml += `<li>${w}</li>`;
+                    });
+                    warningsHtml += '</ul>';
+                    fraudContent.innerHTML = warningsHtml;
+                } else {
+                    fraudBadge.className = 'badge safe';
+                    fraudBadge.innerText = 'SAFE';
+                    fraudContent.innerHTML = '<p style="color: #059669; margin: 0;">No anomalies detected.</p>';
+                }
+            }
+        }
+
+        exportBtn.addEventListener('click', () => {
+            if (!currentData || !currentData.data || !currentData.data.pagewise_line_items) return;
+
+            let csvContent = "data:text/csv;charset=utf-8,";
+            csvContent += "Item Name,Quantity,Rate,Amount\n";
+
+            let grandTotal = 0;
+
+            currentData.data.pagewise_line_items.forEach(page => {
+                page.bill_items.forEach(item => {
+                    const amount = parseFloat(item.item_amount) || 0;
+                    grandTotal += amount;
+
+                    const row = [
+                        `"${item.item_name}"`,
+                        item.item_quantity,
+                        item.item_rate,
+                        amount.toFixed(2)
+                    ].join(",");
+                    csvContent += row + "\n";
+                });
+            });
+
+            // Add Total Row
+            csvContent += `TOTAL,,,${grandTotal.toFixed(2)}\n`;
+
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", "invoice_data.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        });
+
+        function showError(msg) {
+            loader.style.display = 'none';
+            resultContent.style.display = 'block';
+            statusBadge.className = 'badge failed';
+            statusBadge.innerText = 'FAILED';
+            jsonOutput.innerText = msg;
+        }
+    </script>
+</body>
+
+</html>
